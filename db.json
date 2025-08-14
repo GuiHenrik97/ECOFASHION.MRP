@@ -1,0 +1,976 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Camisa Masculina Básica de Algodão",
+      "sexo": "Masculino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "algodão",
+            "quantidade": 1.2,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "algodão",
+            "quantidade": 1.4,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "algodão",
+            "quantidade": 1.6,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/camisa-algodao-m-frente.jpg",
+      "imagemCostas": "imagensDb/camisa-algodao-m-costas.jpg",
+      "modelo": "camiseta",
+      "tipo": "básica"
+    },
+    {
+      "id": 2,
+      "nome": "Camisa de Tecido Piquet",
+      "sexo": "Masculino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "piquet",
+            "quantidade": 1.1,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 3,
+            "unidade": "unidade"
+          }
+        ],
+        "M": [
+          {
+            "material": "piquet",
+            "quantidade": 1.3,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 4,
+            "unidade": "unidade"
+          }
+        ],
+        "G": [
+          {
+            "material": "piquet",
+            "quantidade": 1.5,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 5,
+            "unidade": "unidade"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/camisa-piquet-frente.webp",
+      "imagemCostas": "imagensDb/camisa-piquet-costas.webp",
+      "modelo": "camiseta",
+      "tipo": "básica"
+    },
+    {
+      "id": 3,
+      "nome": "Camiseta Básica de Algodão",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "malha de algodão",
+            "quantidade": 0.9,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "malha de algodão",
+            "quantidade": 1.1,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "malha de algodão",
+            "quantidade": 1.3,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/camisa-algodao-f-frente.webp",
+      "imagemCostas": "imagensDb/camisa-algodao-f-costas.webp",
+      "modelo": "camiseta",
+      "tipo": "básica"
+    },
+    {
+      "id": 4,
+      "nome": "Camisa de Manga Curta Tricoline",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "tricoline",
+            "quantidade": 1.1,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 4,
+            "unidade": "unidade"
+          }
+        ],
+        "M": [
+          {
+            "material": "tricoline",
+            "quantidade": 1.2,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 4,
+            "unidade": "unidade"
+          }
+        ],
+        "G": [
+          {
+            "material": "tricoline",
+            "quantidade": 1.3,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 5,
+            "unidade": "unidade"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/camisa-tricoline-f-frente.jpg",
+      "imagemCostas": "imagensDb/camisa-tricoline-f-costas.jpg",
+      "modelo": "camiseta",
+      "tipo": "social"
+    },
+    {
+      "id": 5,
+      "nome": "Saia Curta de Poliéster",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "poliéster",
+            "quantidade": 0.9,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "zíper invisível",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "poliéster",
+            "quantidade": 1.0,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "zíper invisível",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "poliéster",
+            "quantidade": 1.2,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "zíper invisível",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/saia-poliester-frente.jpg",
+      "imagemCostas": "imagensDb/saia-poliester-costas.jpg",
+      "modelo": "saia",
+      "tipo": "básica"
+    },
+    {
+      "id": 6,
+      "nome": "Saia Curta Jeans",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "jeans com elastano",
+            "quantidade": 1.0,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "jeans com elastano",
+            "quantidade": 1.2,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "jeans com elastano",
+            "quantidade": 1.4,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/saia-jeans-frente.webp",
+      "imagemCostas": "imagensDb/saia-jeans-costas.webp",
+      "modelo": "saia",
+      "tipo": "básica"
+    },
+    {
+      "id": 7,
+      "nome": "Camisa de Manga Longa Básica de Algodão",
+      "sexo": "Masculino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "algodão",
+            "quantidade": 1.5,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 6,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "algodão",
+            "quantidade": 1.7,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 7,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "algodão",
+            "quantidade": 1.9,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 8,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/manga-longa-m-frente.webp",
+      "imagemCostas": "imagensDb/manga-longa-m-costas.webp",
+      "modelo": "manga longa",
+      "tipo": "básica"
+    },
+    {
+      "id": 8,
+      "nome": "Camisa de Manga Longa Social de Algodão com Botões",
+      "sexo": "Masculino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "algodão social",
+            "quantidade": 1.6,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "botão resinado",
+            "quantidade": 6,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "algodão social",
+            "quantidade": 1.8,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "botão resinado",
+            "quantidade": 7,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "algodão social",
+            "quantidade": 2.0,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "botão resinado",
+            "quantidade": 8,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/manga-longa-social-m-frente.jpg",
+      "imagemCostas": "imagensDb/manga-longa-social-m-costas.jpg",
+      "modelo": "manga longa",
+      "tipo": "social"
+    },
+    {
+      "id": 9,
+      "nome": "Camisa de Manga Longa Básica de Algodão",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "algodão",
+            "quantidade": 1.4,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 5,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "algodão",
+            "quantidade": 1.6,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 6,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "algodão",
+            "quantidade": 1.8,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "botão plástico",
+            "quantidade": 7,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/manga-longa-f-frente.jpg",
+      "imagemCostas": "imagensDb/manga-longa-f-costas.jpg",
+      "modelo": "manga longa",
+      "tipo": "básica"
+    },
+    {
+      "id": 10,
+      "nome": "Camisa de Manga Longa Social de Algodão com Botões",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "algodão social",
+            "quantidade": 1.5,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "botão resinado",
+            "quantidade": 6,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "algodão social",
+            "quantidade": 1.7,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "botão resinado",
+            "quantidade": 7,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "algodão social",
+            "quantidade": 1.9,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "botão resinado",
+            "quantidade": 8,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/manga-longa-social-f-frente.webp",
+      "imagemCostas": "imagensDb/manga-longa-social-f-costas.webp",
+      "modelo": "manga longa",
+      "tipo": "social"
+    },
+    {
+      "id": 11,
+      "nome": "Calça Jeans Baggy",
+      "sexo": "Masculino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "jeans com elastano",
+            "quantidade": 1.3,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "tricoline para bolsos",
+            "quantidade": 0.3,
+            "unidade": "m",
+            "sobra": 0.7
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "botão jeans",
+            "quantidade": 1,
+            "unidade": "unidade"
+          }
+        ],
+        "M": [
+          {
+            "material": "jeans com elastano",
+            "quantidade": 1.5,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "tricoline para bolsos",
+            "quantidade": 0.3,
+            "unidade": "m",
+            "sobra": 0.7
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "botão jeans",
+            "quantidade": 1,
+            "unidade": "unidade"
+          }
+        ],
+        "G": [
+          {
+            "material": "jeans com elastano",
+            "quantidade": 1.7,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "tricoline para bolsos",
+            "quantidade": 0.3,
+            "unidade": "m",
+            "sobra": 0.7
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "botão jeans",
+            "quantidade": 1,
+            "unidade": "unidade"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/calca-baggy-m-frente.jpg",
+      "imagemCostas": "imagensDb/calca-baggy-m-costas.jpg",
+      "modelo": "calça",
+      "tipo": "baggy"
+    },
+    {
+      "id": 12,
+      "nome": "Calça Moletom de Algodão e Poliéster",
+      "sexo": "Masculino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "moletom",
+            "quantidade": 1.4,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "elástico",
+            "quantidade": 0.6,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "moletom",
+            "quantidade": 1.6,
+            "unidade": "m",
+            "sobra": 0.4
+          },
+          {
+            "material": "elástico",
+            "quantidade": 0.7,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "moletom",
+            "quantidade": 1.8,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "elástico",
+            "quantidade": 0.8,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/calca-moletom-m-frente.jpg",
+      "imagemCostas": "imagensDb/calca-moletom-m-costas.jpg",
+      "modelo": "calça",
+      "tipo": "moletom"
+    },
+    {
+      "id": 13,
+      "nome": "Calça Jeans Wide Leg",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "jeans",
+            "quantidade": 1.5,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "botão jeans",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "jeans",
+            "quantidade": 1.7,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "botão jeans",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "jeans",
+            "quantidade": 1.9,
+            "unidade": "m",
+            "sobra": 0.1
+          },
+          {
+            "material": "zíper de metal",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "botão jeans",
+            "quantidade": 1,
+            "unidade": "unidade"
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/calca-jeans-f-frente.jpg",
+      "imagemCostas": "imagensDb/calca-jeans-f-costas.jpg",
+      "modelo": "calça",
+      "tipo": "wide leg"
+    },
+    {
+      "id": 14,
+      "nome": "Calça Legging de Poliamida com Elastano",
+      "sexo": "Feminino",
+      "tamanhos": {
+        "P": [
+          {
+            "material": "poliamida com elastano",
+            "quantidade": 1.3,
+            "unidade": "m",
+            "sobra": 0.2
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "M": [
+          {
+            "material": "poliamida com elastano",
+            "quantidade": 1.5,
+            "unidade": "m",
+            "sobra": 0.0
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 1,
+            "unidade": "carretel"
+          }
+        ],
+        "G": [
+          {
+            "material": "poliamida com elastano",
+            "quantidade": 1.7,
+            "unidade": "m",
+            "sobra": 0.3
+          },
+          {
+            "material": "linha de poliéster",
+            "quantidade": 2,
+            "unidade": "carretel"
+          }
+        ]
+      },
+      "imagemFrente": "imagensDb/calca-poliamida-f-frente.webp",
+      "imagemCostas": "imagensDb/calca-poliamida-f-costas.webp",
+      "modelo": "calça",
+      "tipo": "legging"
+    }
+  ],
+"pedidos": [
+    {
+      "id": "cbe7",
+      "produtoId": 1,
+      "nomeProduto": "Camisa Masculina Básica de Algodão",
+      "tamanho": "P",
+      "quantidade": 5,
+      "materiais": [
+        {
+          "material": "algodão",
+          "unidade": "m",
+          "quantidadePorPeça": 1.2,
+          "quantidadeTotal": 6,
+          "sobraTotal": 1.5
+        },
+        {
+          "material": "linha de poliéster",
+          "unidade": "carretel",
+          "quantidadePorPeça": 1,
+          "quantidadeTotal": 5,
+          "sobraTotal": 0
+        }
+      ]
+    },
+    {
+      "id": "d7f3",
+      "produtoId": 5,
+      "nomeProduto": "Saia Curta de Poliéster",
+      "tamanho": "P",
+      "quantidade": 5,
+      "materiais": [
+        {
+          "material": "poliéster",
+          "unidade": "m",
+          "quantidadePorPeça": 0.9,
+          "quantidadeTotal": 4.5,
+          "sobraTotal": 0.5
+        },
+        {
+          "material": "zíper invisível",
+          "unidade": "unidade",
+          "quantidadePorPeça": 1,
+          "quantidadeTotal": 5,
+          "sobraTotal": 0
+        },
+        {
+          "material": "linha de poliéster",
+          "unidade": "carretel",
+          "quantidadePorPeça": 1,
+          "quantidadeTotal": 5,
+          "sobraTotal": 0
+        }
+      ]
+    }
+  ]
+}
+

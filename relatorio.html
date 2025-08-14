@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Relatório de Materiais - EcoFashion.MRP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="https://kit.fontawesome.com/652d5e6ed7.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Dela+Gothic+One&family=Kumbh+Sans:wght@100..900&family=Lexend:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+        body {
+            background-color: #f4f3f3;
+            font-family: "Kumbh Sans", sans-serif;
+        }
+
+        .brand {
+            font-family: "Dela Gothic One", sans-serif;
+            font-size: 3rem;
+            font-weight: 1000;
+        }
+
+        .brand span {
+            color: #4CAF50;
+        }
+
+        .navbar {
+            background-color: #f9f9f9;
+        }
+
+        .titulohome {
+            font-family: "Dela Gothic One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: clamp(1.8rem, 4vw + 0.5rem, 2.125rem);
+            color: #24ac4b;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        #fashiontit {
+            color: black;
+            transition: color 0.3s;
+        }
+
+        .titulohome:hover {
+            color: rgb(0, 85, 25);
+        }
+
+        .titulohome:hover #fashiontit {
+            color: rgb(0, 55, 15);
+        }
+
+        .menuhome a {
+            text-decoration: none;
+            font-size: clamp(1rem, 2vw + 0.5rem, 1.125rem);
+            font-family: "Kumbh Sans", sans-serif;
+            font-weight: 350;
+            color: black;
+            padding-right: 30px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .menuhome a::before {
+            background: hsl(45 100% 70%);
+            content: "";
+            inset: 0;
+            position: absolute;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.5s ease-in-out;
+            z-index: -1;
+        }
+
+        .menuhome a:hover::before {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        #voltarchamativo {
+            color: #da680f
+        }
+
+        #voltarchamativo:hover {
+            color: #000000;
+
+        }
+
+
+        .chart-container {
+            padding: 2rem;
+        }
+
+        .graph-title {
+            text-align: center;
+            font-family: "Dela Gothic One", sans-serif;
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .titulohome {
+            font-family: "Dela Gothic One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            font-size: clamp(1.8rem, 4vw + 0.5rem, 2.125rem);
+            color: #24ac4b;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        #fashiontit {
+            color: black;
+            transition: color 0.3s;
+        }
+
+        .titulohome:hover {
+            color: rgb(0, 85, 25);
+        }
+
+        .titulohome:hover #fashiontit {
+            color: rgb(0, 55, 15);
+        }
+
+        .menuhome a {
+            text-decoration: none;
+            font-size: clamp(1rem, 2vw + 0.5rem, 1.125rem);
+            font-family: "Kumbh Sans", sans-serif;
+            font-weight: 350;
+            color: black;
+            padding-right: 30px;
+            position: relative;
+        }
+
+        .menuhome a::before {
+            background: hsl(45 100% 70%);
+            content: "";
+            inset: 0;
+            position: absolute;
+            transform: scaleX(0);
+            transform-origin: right;
+            transition: transform 0.5s ease-in-out;
+            z-index: -1;
+        }
+
+        .menuhome a:hover::before {
+            transform: scaleX(1);
+            transform-origin: left;
+        }
+
+        .info-box {
+            background-color: #24ac4b;
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: inset 0 0 0.5rem rgba(0, 51, 102, 0.1);
+            text-align: justify;
+            font-size: 1.05rem;
+            font-family: "Kumbh Sans", sans-serif;
+        }
+
+        .info-sobra h3 {
+            font-family: "Dela Gothic One", sans-serif;
+            font-size: 2rem;
+            color: white;
+            background-image: url("img/traçadotexto.png");
+            background-repeat: no-repeat;
+            background-position: left bottom;
+            background-size: 100px auto;
+            margin-left: 1rem;
+
+        }
+
+        .info-consumo h3 {
+            font-family: "Dela Gothic One", sans-serif;
+            font-size: 2rem;
+            color: white;
+            background-image: url("img/traçadotexto.png");
+            background-repeat: no-repeat;
+            background-position: right bottom;
+            background-size: 100px auto;
+            margin-right: 1rem;
+
+        }
+
+        .info-box p {
+            font-size: larger;
+            color: white;
+            margin-right: 1rem;
+            margin-left: 1rem;
+        }
+
+        .suggestion-box {
+            background-color: #24ac4b;
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: inset 0 0 0.5rem rgba(0, 51, 102, 0.1);
+            text-align: justify;
+            font-size: 1.05rem;
+            font-family: "Kumbh Sans", sans-serif;
+        }
+
+        .suggestion-box h3 {
+            font-family: "Dela Gothic One", sans-serif;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: white;
+            background-image: url("img/traçadotexto.png");
+            background-repeat: no-repeat;
+            background-position: center bottom;
+            background-size: 100px auto;
+        }
+
+        .suggestion-box ul {
+            font-size: larger;
+            color: white;
+            margin-right: 3rem;
+            margin-left: 3rem;
+        }
+
+        .card-custom {
+            background-color: #24AC4B;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            transition: transform 0.2s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0);
+        }
+
+        .card-custom:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon-circle {
+            background-color: white;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px auto;
+            color: #24AC4B;
+            font-size: 36px;
+        }
+
+        canvas {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .ecofooter {
+            background-color: #f5f5f5;
+            padding-top: 120px;
+            padding-bottom: 0;
+            font-size: 14px;
+
+        }
+
+        .titulorodape {
+            font-family: "Dela Gothic One", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+            color: black;
+            text-decoration: none;
+            transition: color 0.3s;
+
+        }
+
+        #fashionrodape {
+            color: #24ac4b;
+
+        }
+
+        .ecofootercontent {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 2rem;
+            padding-bottom: 30px;
+
+        }
+
+        .ecofooterdir {
+            max-width: 300px;
+        }
+
+        .eco-logo {
+            font-weight: bold;
+            font-size: clamp(1.75rem, 3vw + 0.75rem, 1.875rem);
+
+        }
+
+        .eco-desc {
+            margin-top: 10px;
+            margin-bottom: 15px;
+            color: #0000008e;
+            font-family: "Kumbh Sans", sans-serif;
+            font-size: clamp(0.9rem, 2vw + 0.1rem, 1rem);
+            padding-top: 5px;
+            padding-bottom: 20px;
+
+        }
+
+        .eco-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background-color: #fff;
+            color: black;
+            transition: all 0.3s ease;
+            font-size: 16px;
+            text-decoration: none;
+            border: 1px solid #b4b4b4;
+        }
+
+        .eco-social a:hover {
+            background-color: #ff9318;
+            color: #fff;
+            border: 0px;
+        }
+
+        .ecofooterlinks {
+            padding-top: 10px;
+            display: flex;
+            gap: 6rem;
+            flex-wrap: wrap;
+            font-family: "Kumbh Sans", sans-serif;
+        }
+
+        .ecofooterlinks h6 {
+            font-weight: 500;
+            margin-bottom: 10px;
+            color: black;
+        }
+
+        .ecofooterlinks ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .ecofooterlinks ul li {
+            margin-bottom: 6px;
+            padding-bottom: 10px;
+        }
+
+        .ecofooterlinks ul li a {
+            text-decoration: none;
+            color: #888;
+            font-weight: 400;
+            font-size: clamp(0.9rem, 2vw + 0.2rem, 0.9375rem);
+
+        }
+
+        .ecofooterlinks ul li a:hover {
+            color: #f57224;
+        }
+
+        .ecofooterfim {
+            font-family: "Kumbh Sans", sans-serif;
+            font-weight: 500;
+            border-top: 1px solid #d1d1d1;
+            padding: 20px 0;
+            color: #555555e0;
+            font-size: clamp(0.8rem, 1.5vw + 0.2rem, 0.875rem);
+            text-align: center;
+            background: transparent;
+            max-width: 1200px;
+            margin: 0 auto;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light px-4 py-3">
+        <a class="titulohome navbar-brand" href="home.html">ECO<span id="fashiontit">FASHION</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarEco"
+            aria-controls="navbarEco" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarEco">
+            <div class="menuhome ms-auto d-flex flex-column flex-lg-row">
+                <a href="menusistema.html" class="me-lg-3 mb-2 mb-lg-0" id="voltarchamativo">Voltar</a>
+                <a href="#" class="me-lg-3 mb-2 mb-lg-0">Início</a>
+                <a href="#" class="me-lg-3 mb-2 mb-lg-0">Sobre</a>
+                <a href="#">Contato</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container chart-container">
+        <h1 class="text-center mb-5" style="font-family: 'Dela Gothic One', sans-serif; color: #24ac4b;">
+            Relatório de Uso Eficiente de Materiais
+        </h1>
+
+
+        <!-- Primeira Linha -->
+        <div class="row align-items-start mb-4">
+            <div class="col-12">
+                <div class="info-box">
+                    <div class="row align-items-center">
+                        <!-- Gráfico -->
+                        <div class="col-md-4 mb-3 mb-md-0">
+                            <h5 class="graph-title">Consumo de Materiais (kg)</h5>
+                            <canvas id="barChart"></canvas>
+                        </div>
+
+                        <!-- Imagem central -->
+                        <div class="col-md-4 text-center mb-3 mb-md-0">
+                            <img src="img/reutilizar.png" alt="Ilustração" class="img-fluid rounded"
+                                style="max-height: 300px;" />
+                        </div>
+
+                        <!-- Texto à direita -->
+                        <div class="col-md-4 info-consumo text-end">
+                            <h3 class="text-end">(Re)Pensar no Consumo de Materiais</h3>
+                            <p id="textoConsumo" class="mb-0"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Segunda Linha -->
+        <div class="row align-items-start mb-4">
+            <div class="col-12">
+                <div class="info-box">
+                    <div class="row align-items-center">
+                        <!-- Gráfico -->
+                        <div class="col-md-4 info-sobra text-start">
+                            <h3>Analisando as suas Sobras</h3>
+                            <p id="textoSobra"></p>
+                        </div>
+
+                        <!-- Imagem central -->
+                        <div class="col-md-4 text-center mb-3 mb-md-0">
+                            <img src="img/costura.png" alt="Ilustração" class="img-fluid rounded"
+                                style="max-height: 300px;" />
+                        </div>
+
+                        <!-- Texto à direita -->
+                        <div class="col-md-4 mb-3 mb-md-0">
+                            <h5 class="graph-title">Desperdício por Material (%)</h5>
+                            <canvas id="pieChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sugestões -->
+        <div class="suggestion-box">
+            <h3>Sugestões de Reuso de Materiais</h3>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-sm-6 col-md-3">
+                    <a href="">
+                        <div class="card card-custom text-center p-4">
+                            <div class="icon-circle">
+                                <i class="bi bi-scissors"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3">
+                    <a href="">
+                        <div class="card card-custom text-center p-4">
+                            <div class="icon-circle">
+                                <i class="bi bi-rulers"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="col-12 col-sm-6 col-md-3">
+                    <a href="">
+                        <div class="card card-custom text-center p-4">
+                            <div class="icon-circle">
+                                <i class="bi bi-recycle"></i>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <ul id="listaReusos"></ul>
+        </div>
+
+
+
+
+        <footer class="ecofooter">
+            <div class="container ecofootercontent">
+                <div class="ecofooterdir">
+                    <h5 class="eco-logo titulorodape"><span id="fashionrodape">ECO</span>FASHION</h5>
+                    <p class="eco-desc">Um sistema de moda com consciência e eficiência que respeita o planeta.</p>
+                    <div class="eco-social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="ecofooterlinks">
+                    <div class="telasmenores">
+                        <h6>SOBRE</h6>
+                        <ul>
+                            <li><a href="#">Índice</a></li>
+                            <li><a href="#">MRP</a></li>
+                            <li><a href="#">DEVs</a></li>
+                        </ul>
+                    </div>
+                    <div class="telasmenores">
+                        <h6>TERMOS</h6>
+                        <ul>
+                            <li><a href="#">Suporte</a></li>
+                            <li><a href="#">Termos e Condições</a></li>
+                            <li><a href="#">Política de Privacidade</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h6>CONTATO</h6>
+                        <ul>
+                            <li><a href="#">E-mail</a></li>
+                            <li><a href="#">Telefone</a></li>
+                            <li><a href="#">Redes Sociais</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="ecofooterfim">
+                EcoFashion © 2025, Todos os direitos reservados
+            </div>
+        </footer>
+
+        <script>
+            async function gerarRelatorios() {
+                try {
+                    const resposta = await fetch('http://localhost:3000/pedidos');
+                    const dados = await resposta.json();
+
+                    const materiaisMap = new Map();
+
+                    dados.forEach(p => {
+                        p.materiais.forEach(m => {
+                            const key = m.material;
+                            const usado = m.quantidadeTotal;
+                            const sobra = m.sobraTotal || 0;
+
+                            if (!materiaisMap.has(key)) {
+                                materiaisMap.set(key, { usado: 0, sobra: 0 });
+                            }
+
+                            materiaisMap.get(key).usado += usado;
+                            materiaisMap.get(key).sobra += sobra;
+                        });
+                    });
+
+                    const materiais = [...materiaisMap.keys()];
+                    const usados = materiais.map(m => materiaisMap.get(m).usado);
+                    const sobras = materiais.map(m => materiaisMap.get(m).sobra);
+                    const desperdicioPorcentagem = materiais.map((m, i) =>
+                        ((sobras[i] / (usados[i] + sobras[i])) * 100).toFixed(1)
+                    );
+
+                    // Gráfico de Barras
+                    new Chart(document.getElementById("barChart"), {
+                        type: "bar",
+                        data: {
+                            labels: materiais,
+                            datasets: [{
+                                label: "Quantidade Usada (kg)",
+                                data: usados,
+                                backgroundColor: "white"
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            scales: {
+                                y: {
+                                    beginAtZero: true,
+                                    ticks: { color: "white" },
+                                    grid: { color: "rgba(255, 255, 255, 0.2)" }
+                                },
+                                x: {
+                                    ticks: { color: "white" },
+                                    grid: { color: "rgba(255, 255, 255, 0.2)" }
+                                }
+                            },
+                            plugins: {
+                                legend: { labels: { color: "white" } }
+                            }
+                        }
+                    });
+
+                    // Gráfico de Pizza
+                    new Chart(document.getElementById("pieChart"), {
+                        type: "pie",
+                        data: {
+                            labels: materiais,
+                            datasets: [{
+                                label: "Desperdício (%)",
+                                data: desperdicioPorcentagem,
+                                backgroundColor: [
+                                    "#ffffff",
+                                    "#f0f0f0",
+                                    "#e0e0e0",
+                                    "#d0d0d0",
+                                    "#c0c0c0"
+                                ]
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            plugins: {
+                                legend: {
+                                    labels: { color: "white" }
+                                }
+                            }
+                        }
+                    });
+
+                    // Texto 1
+                    const maisUsado = materiais[usados.indexOf(Math.max(...usados))];
+                    document.getElementById("textoConsumo").textContent =
+                        `O material mais utilizado foi "${maisUsado}", com um total de ${Math.max(...usados)} kg aplicados na produção. Isso demonstra uma preferência clara por esse recurso nos pedidos mais recentes.`;
+
+                    // Texto 2
+                    const maisSobra = materiais[sobras.indexOf(Math.max(...sobras))];
+                    document.getElementById("textoSobra").textContent =
+                        `Apesar do uso eficiente, o material "${maisSobra}" gerou o maior volume de sobra, totalizando ${Math.max(...sobras)} kg. É importante considerar novas formas de aproveitamento desse excedente.`;
+
+                    // Sugestões de Reuso
+                    // Sugestões de Reuso baseadas em produtos reais
+                    const ul = document.getElementById("listaReusos");
+                    ul.innerHTML = "";
+
+                    const produtosRes = await fetch("http://localhost:3000/produtos");
+                    const produtosBase = await produtosRes.json();
+
+                    materiais.forEach(material => {
+                        const sobra = materiaisMap.get(material).sobra;
+
+                        if (sobra <= 0) return;
+
+                        let sugestoes = [];
+
+                        produtosBase.forEach(produto => {
+                            for (const tamanho in produto.tamanhos) {
+                                const materiaisDoProduto = produto.tamanhos[tamanho];
+                                const matInfo = materiaisDoProduto.find(m => m.material === material);
+
+                                if (matInfo) {
+                                    const quantidadePorPeca = matInfo.quantidade;
+                                    if (quantidadePorPeca > 0) {
+                                        const quantidadeExtra = Math.floor(sobra / quantidadePorPeca);
+                                        if (quantidadeExtra > 0) {
+                                            sugestoes.push(`${quantidadeExtra} ${produto.nome} (${tamanho})`);
+                                        }
+                                    }
+                                }
+                            }
+                        });
+
+                        if (sugestoes.length > 0) {
+                            const li = document.createElement("li");
+                            li.textContent = `Com a sobra de ${sobra.toFixed(2)} kg de "${material}", pode-se confeccionar: ${sugestoes.join(" ou ")}.`;
+                            ul.appendChild(li);
+                        }
+                    });
+
+
+                } catch (erro) {
+                    console.error("Erro ao carregar dados:", erro);
+                    alert("Não foi possível carregar os dados do relatório.");
+                }
+            }
+
+            gerarRelatorios();
+        </script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+</body>
+
+</html>

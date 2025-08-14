@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoFashion - Calculadora</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="icon" href="image/icone.ico" type="image/png">
+  <link rel="stylesheet" href="stylecalc.css" />
+  <script src="calculadorapag.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Navbar e Logo -->
+  <nav class="navbar navbar-expand-lg navbar-light px-4 py-3">
+    <a class="titulohome navbar-brand" href="home.html">ECO<span id="fashiontit">FASHION</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarEco"
+      aria-controls="navbarEco" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarEco">
+      <div class="menuhome ms-auto d-flex flex-column flex-lg-row">
+        <a href="menusistema.html" class="me-lg-3 mb-2 mb-lg-0" id="voltarchamativo">Voltar</a>
+        <a href="#" class="me-lg-3 mb-2 mb-lg-0">Início</a>
+        <a href="#" class="me-lg-3 mb-2 mb-lg-0">Sobre</a>
+        <a href="#">Contato</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <div class="container-fluid p-4">
+
+    <div class="row align-items-start mb-5 gx-4">
+
+      <!-- Menu Lateral Vertical -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="text-uppercase" id="modelosdisptit">Modelos Disponíveis</h5>
+        <div class="menu-vertical">
+          <div class="modelo-item mt-2" onclick="selecionarModelo('calca')">
+            <img src="image/calcamenu.png" alt="Calça" />
+            <span>Calça</span>
+          </div>
+          <div class="modelo-item" onclick="selecionarModelo('blusa')">
+            <img src="image/camisamenu.png" alt="Blusa" />
+            <span>Camiseta</span>
+          </div>
+          <div class="modelo-item" onclick="selecionarModelo('blusa-longa')">
+            <img src="image/mangalonga.png" alt="Blusa Manga Longa" />
+            <span>Manga Longa</span>
+          </div>
+          <div class="modelo-item" onclick="selecionarModelo('saia')">
+            <img src="image/saiamenu.jpg" alt="Saia" />
+            <span>Saia</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carrossel - Imagem do Modelo -->
+      <div class="col-lg-5 col-md-6 text-center mb-4 mb-md-0">
+        <div id="carouselProduto" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="/image/calçamoletom.jpg" class="d-block mx-auto imagem-produto" alt="Produto 1">
+            </div>
+            <div class="carousel-item">
+              <img src="/image/calçamenu.jpg" class="d-block mx-auto imagem-produto" alt="Produto 2">
+            </div>
+          </div>
+
+          <!-- Botões do Carrossel -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselProduto" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselProduto" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Próximo</span>
+          </button>
+        </div>
+      </div>
+
+
+      <!-- Parte da Calculadora -->
+      <div class="col-lg-5 col-md-5 d-flex flex-column justify-content-center" id="alinhartablet">
+        <h2 class="titulo">CALCULADORA</h2>
+        <p id="nomedomodelo">Calça</p>
+        <hr>
+        <form id="form-calculo">
+
+          <!-- Opções de MATERIAIS -->
+          <div class="d-flex justify-content-between flex-wrap gap-3 mb-4">
+            <div class="mb-4 d-flex justify-content-between align-items-start flex-wrap gap-3">
+              <div class="material-group">
+                <label class="form-label d-block mb-2 subtitcalc">Material</label>
+                <div class="d-flex flex-column gap-2">
+                  <!-- MATERIAL 1 - JEANS -->
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="checkbox-wrapper-12">
+                      <div class="cbx">
+                        <input id="check-jeans" type="checkbox" name="material" value="Jeans"
+                          onclick="selecionarMaterial(this)" />
+                        <label for="check-jeans"></label>
+                        <svg width="15" height="14" viewBox="0 0 15 14" fill="none">
+                          <path d="M2 8.36364L6.23077 12L13 2"></path>
+                        </svg>
+                      </div>
+                    </div>
+                    <label for="check-jeans" class="material-label">Jeans</label>
+                  </div>
+
+                  <!-- MATERIAL 2 - POLIESTER -->
+                  <div class="d-flex align-items-center gap-2">
+                    <div class="checkbox-wrapper-12">
+                      <div class="cbx">
+                        <input id="check-poliester" type="checkbox" name="material" value="Poliéster"
+                          onclick="selecionarMaterial(this)" />
+                        <label for="check-poliester"></label>
+                        <svg width="15" height="14" viewBox="0 0 15 14" fill="none">
+                          <path d="M2 8.36364L6.23077 12L13 2"></path>
+                        </svg>
+                      </div>
+                    </div>
+                    <label for="check-poliester" class="material-label">Poliéster</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- QUANTIDADE -->
+            <div>
+              <label class="form-label subtitcalc" id="quantidadecal">Quantidade</label>
+              <div class="quantidade-control">
+                <button type="button" class="quant-btn" onclick="alterarQuantidade(-1)">–</button>
+                <input type="number" id="quantidade" value="1" min="1" />
+                <button type="button" class="quant-btn quant-sinalm" onclick="alterarQuantidade(1)">+</button>
+              </div>
+            </div>
+
+            <!-- GÊNERO -->
+            <div>
+              <label class="form-label subtitcalc">Gênero</label><br />
+              <button type="button" class="genero-btn ativo" onclick="selecionarGenero(this, 'F')">F</button>
+              <button type="button" class="genero-btn" onclick="selecionarGenero(this, 'M')">M</button>
+            </div>
+          </div>
+
+          <!-- TAMANHO -->
+          <div class="mb-4">
+            <p class="text-end" id="guiatam" data-bs-toggle="modal" data-bs-target="#modalGuiaTamanhos">
+              Guia de Tamanhos
+            </p>
+            <label class="form-label" id="tittam">Tamanho</label>
+            <select id="tamanho" class="form-select selectam">
+              <option value="P">P</option>
+              <option value="M">M</option>
+              <option value="G">G</option>
+            </select>
+          </div>
+
+          <!-- Modal - Guia de Tamanhos -->
+          <div class="modal fade" id="modalGuiaTamanhos" tabindex="-1" aria-labelledby="modalGuiaTamanhosLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered">
+              <div class="modal-content">
+                <div class="modal-header">
+                  <h5 class="modal-title" id="modalGuiaTamanhosLabel">Guia de Tamanhos</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fechar"></button>
+                </div>
+                <div class="modal-body">
+                  <img src="/image/tabelamedidas.jpg" alt="Guia de Tamanhos" class="img-fluid">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Botão de Calcular da Calculadora -->
+          <button type="button" class="btn botao-calcular" onclick="calcularMateriaPrima()">Calcular</button>
+        </form>
+      </div>
+
+
+      <div class="row mt-4">
+        <!-- Seção da Matéria-Prima -->
+        <div class="col-md-6">
+          <div class="materia-box">
+            <div class="materia-header d-flex justify-content-between align-items-center">
+              <h4 class="mb-0">Matéria-Prima Necessária</h4>
+              <button class="toggle-btn" onclick="toggleMateriaPrima()">+</button>
+            </div>
+            <div class="linha-verde"></div>
+            <div id="materia-conteudo" class="materia-conteudo collapsed">
+              <p id="descricmp">Para esse modelo nosso cálculo se baseia nas quantidades abaixo:</p>
+              <div id="materia-prima-texto">
+                <strong class="textgmp">FEMININO</strong><br />
+                <strong class="cortammp">P</strong> - 1.30 m de jeans com elastano (98% algodão, 2% elastano), 0.30 m
+                de tricoline para bolsos, 2 carretéis de linha de poliéster, zíper de metal 15 cm, 1 botão
+                jeans.<br />
+                <strong class="cortammp">M</strong> - 1.50 m de jeans com elastano (98% algodão, 2% elastano), 0.30 m
+                de tricoline para bolsos, 2 carretéis de linha de poliéster, zíper de metal 16 cm, 1
+                botão.<br /><br />
+                <strong class="textgmp">MASCULINO</strong><br />
+                <strong class="cortammp">M</strong> - 1.50 m de jeans rígido com ou leve elastano (99% algodão, 1%
+                elastano), 0.30 m de tricoline para bolsos, 2 carretéis de linha de poliéster.
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis quia repellat atque temporibus?
+                Rem, fugiat molestias quis possimus cum perferendis autem sed recusandae similique reiciendis animi
+                accusantium repellendus, tenetur vero?
+                Sunt atque nesciunt repellendus ducimus? Error praesentium animi, eius nam unde ipsa ea, officia
+                mollitia sunt consectetur optio magnam quo similique doloribus qui architecto, consequatur sequi.
+                Corporis fuga facere id.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seção do Resultado -->
+        <div class="col-md-6">
+          <div class="resultado-box">
+            <h4>RESULTADO</h4>
+            <div class="linha-verde"></div>
+            <p id="resultado-texto">Aqui aparecerá o resultado do cálculo com base nas seleções feitas.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Script do Bootstrap pra rodar o Carrossel - Favor, não Mexer! -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+      <!-- SVG da Animação ao Escolher o Material do Item | Favor, não Mexer -->
+      <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: none">
+        <defs>
+          <filter id="goo-12">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"></feGaussianBlur>
+            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  
+                0 1 0 0 0  
+                0 0 1 0 0  
+                0 0 0 22 -7" result="goo-12">
+            </feColorMatrix>
+            <feBlend in="SourceGraphic" in2="goo-12"></feBlend>
+          </filter>
+        </defs>
+      </svg>
+
+</body>
+</html>
